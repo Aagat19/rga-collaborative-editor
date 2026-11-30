@@ -113,7 +113,7 @@ class ProcessEndToEndTests(unittest.TestCase):
             for replica in ("alice", "bob", "carol")
         ]
         for client in self.clients:
-            client.wait_for("Connected.")
+            client.wait_for("Connected as")
             client.wait_for("READY")
 
     def tearDown(self) -> None:

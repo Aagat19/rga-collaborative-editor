@@ -1,0 +1,18 @@
+[project]
+name = "rga-collaborative-editor"
+version = "1.1.0"
+description = "Real-time collaborative text editor built on an RGA sequence CRDT, with offline editing and a persistent TCP/SQLite relay"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []  # standard library only
+
+[project.scripts]
+rga-relay = "network_relay:main"
+rga-client = "network_client:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["crdt_editor", "editor", "network_client", "network_relay"]
